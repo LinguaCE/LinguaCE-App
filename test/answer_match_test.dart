@@ -5,7 +5,7 @@ import 'package:lingua_ce/screens/exercise_screen.dart';
 void main() {
   group('réponse tapée', () {
     test('formes de référence acceptées, avec ou sans diacritiques', () {
-      expect(ExerciseScreen.answerMatches('Duqa barkalla', 'Duqa barkalla'),
+      expect(ExerciseScreen.answerMatches('Dokqa barkalla', 'Dokqa barkalla'),
           isTrue);
       expect(ExerciseScreen.answerMatches('marsa vogiyla', 'Marşa voġiyla'),
           isTrue);
@@ -20,7 +20,7 @@ void main() {
 
     test('une autre réponse reste fausse', () {
       expect(ExerciseScreen.answerMatches('pxi', 'qoə'), isFalse);
-      expect(ExerciseScreen.answerMatches('Barkalla duqa', 'Duqa barkalla'),
+      expect(ExerciseScreen.answerMatches('Barkalla dokqa', 'Dokqa barkalla'),
           isFalse);
     });
   });
@@ -36,6 +36,8 @@ void main() {
       RegExp(r'(?<!в)огӀийла'),
       RegExp(r'(?<!v)oġiyla'),
       RegExp('Barkalla duqa'),
+      RegExp('Duqa barkalla'),
+      RegExp('Дукха баркалла'),
       RegExp('Vorx'),
       // « qo » isolé ; « \b » seul ne suffit pas : « ə » n'est pas une
       // lettre pour les expressions régulières, « qoə » matcherait.

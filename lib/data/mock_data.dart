@@ -164,7 +164,7 @@ class MockData {
       ),
       Exercise(
         type: ExerciseType.translation,
-        cyrillic: 'Дукха баркалла', translit: 'Duqa barkalla',
+        cyrillic: 'Доккха баркалла', translit: 'Dokqa barkalla',
         french: 'Merci beaucoup',
         prompt: 'Traduis en tchétchène :\n"Merci beaucoup"',
       ),

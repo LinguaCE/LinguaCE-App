@@ -11,7 +11,8 @@
 > 1. `Марша вогӀийла` (préfixe de classe в-) est la forme de référence ;
 >    variantes d'accord `йогӀийла`, `догӀийла`, `богӀийла`.
 > 2. `Дукха баркалла` (modificateur avant) ; `Баркалла дукха` existe à
->    l'oral / en emphase.
+>    l'oral / en emphase. **Remplacé le 2026-12-26 (décision auteur) :
+>    `Доккха баркалла`.**
 > 3. Formes absolues `кхоъ` / `пхиъ` quand le nombre est cité seul ; formes
 >    courtes `кхо` / `пхи` devant un nom.
 >

@@ -17,7 +17,7 @@ Lexeme _l(int id, String cyr, String lat, String pos,
 final _words = [
   _l(1, 'баркалла', 'barkalla', 'interjection',
       t: {'FR': ['Merci'], 'EN': ['Thank you'], 'RU': ['Спасибо']}),
-  _l(2, 'дукха баркалла', 'duqa barkalla', 'phrase',
+  _l(2, 'доккха баркалла', 'dokqa barkalla', 'phrase',
       t: {'FR': ['Merci beaucoup'], 'EN': ['Thank you very much']}),
   _l(3, 'кӀайн', 'k̇ayŋ', 'adjective',
       t: {'FR': ['Blanc'], 'EN': ['White']}),
@@ -83,7 +83,7 @@ void main() {
     });
 
     test('exact avant début de mot avant le reste', () {
-      // « merci » : exact pour barkalla, début de mot pour duqa barkalla.
+      // « merci » : exact pour barkalla, début de mot pour dokqa barkalla.
       expect(_ids('merci'), [1, 2]);
       // « barkalla » : exact pour 1, début du 2ᵉ mot pour 2.
       expect(_ids('barkalla').first, 1);
